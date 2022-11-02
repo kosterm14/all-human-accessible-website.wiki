@@ -2,7 +2,7 @@ Ik kreeg als feedback van mijn opdrachtgever dat ik de lay-out van mijn homepage
 
 ![14okt](https://user-images.githubusercontent.com/61830362/198561952-8c5f1d5b-4404-4b3f-a74b-667569d7bb6a.jpg)
 
-andere feedback
+andere feedback die ze aan ons allemaal gaf
 
 ![image](https://user-images.githubusercontent.com/61830362/198562356-b2ba3c40-16c5-4e0c-9106-f0b9583ea3d8.png)
 
