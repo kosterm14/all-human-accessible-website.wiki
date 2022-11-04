@@ -10,4 +10,4 @@ Daar kwam dit uit
 
 ![image](https://user-images.githubusercontent.com/61830362/199472076-82805e2b-d039-472e-98ed-149958562fcc.png)
 
-Mijn hiërarchie klopt dus
+Mijn hiërarchie klopt dus wel alleen kan ik ook gebruik maken van een h2 of eventueel een h3.
