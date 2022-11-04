@@ -4,7 +4,7 @@ Ook moet ik de hexes op mijn home page niet andere groottes geven omdat ik zo ni
 
 ![14okt](https://user-images.githubusercontent.com/61830362/198561952-8c5f1d5b-4404-4b3f-a74b-667569d7bb6a.jpg)
 
-Ze zei vandaag (04/11) dat ik de homepage ook zo kon laten. Ze liet het aan iemand anders zien en die vond het wel leuk.
+Ze zei vandaag (04/11) dat ik de homepage ook zo kon laten. Ze liet het aan iemand anders zien en die vond het wel leuk. Het is misschien een idee om alle homepages zo te doen.
 
 Andere feedback die ze aan ons allemaal gaf
 
