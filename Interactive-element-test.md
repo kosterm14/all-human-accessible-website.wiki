@@ -8,3 +8,9 @@ Er is duidelijk aangegeven wat klikbare elementen zijn door gebruik te maken van
 Maar er is wel een element wat niet klikbaar is waar je door de pijltjes wel zou denken dat het interactief is.
 
 ![image](https://user-images.githubusercontent.com/61830362/199490127-ec66813f-a1e6-41ee-8b10-fd09ade338ed.png)
+
+Dit kan verbeterd worden door dat element ook interactief te maken.
+
+Ook lezen sommige screenreaders de <<< tekens op en dit kan vervelend zijn voor slechtziende mensen.
+
+Dit kan verbeterd worden door bijvoorbeeld een afbeelding te gebruiken i.p.v. >>>.
