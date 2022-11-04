@@ -6,7 +6,7 @@ Ook moet ik de hexes op mijn home page niet andere groottes geven omdat ik zo ni
 
 Ze zei vandaag (04/11) dat ik de homepage ook zo kon laten. Ze liet het aan iemand anders zien en die vond het wel leuk.
 
-andere feedback die ze aan ons allemaal gaf
+Andere feedback die ze aan ons allemaal gaf
 
 ![image](https://user-images.githubusercontent.com/61830362/198562356-b2ba3c40-16c5-4e0c-9106-f0b9583ea3d8.png)
 
