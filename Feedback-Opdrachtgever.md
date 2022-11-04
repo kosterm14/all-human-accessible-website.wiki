@@ -8,6 +8,12 @@ Ze zei vandaag (04/11) dat ik de homepage ook zo kon laten. Ze liet het aan iema
 
 Andere feedback die ze aan ons allemaal gaf
 
+14/10
+
 ![image](https://user-images.githubusercontent.com/61830362/198562356-b2ba3c40-16c5-4e0c-9106-f0b9583ea3d8.png)
 
 ![image](https://user-images.githubusercontent.com/61830362/198562488-588fa467-58c9-402f-81a3-781dfcdef837.png)
+
+4/11
+
+![image](https://user-images.githubusercontent.com/61830362/199973105-a316b9a4-b389-41e6-a720-ec1a37c3c59f.png)
